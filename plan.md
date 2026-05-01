@@ -1,5 +1,7 @@
 # Church technology hub — plan
 
+**Repository:** [github.com/jbctechsolutions/church-tech](https://github.com/jbctechsolutions/church-tech)
+
 Working plan for JBC Tech Solutions’ church / missions technology vertical (paid consultancy + tools). Last updated: 2026-05-01.
 
 ## Goals
