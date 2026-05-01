@@ -1,0 +1,13 @@
+{
+  "name": "church-tech",
+  "private": true,
+  "description": "Church technology hub (churchtech.jbc.dev). Compound Engineering skills: global ~/.cursor/skills (see ~/.cursor/scripts/vendor-compound-engineering-global.sh).",
+  "scripts": {
+    "vendor:compound-engineering": "bash scripts/vendor-compound-engineering.sh",
+    "compound-engineering:install-opencode": "PATH=\"$HOME/.bun/bin:$PATH\" bunx @every-env/compound-plugin install compound-engineering --to opencode",
+    "compound-engineering:cleanup-opencode": "PATH=\"$HOME/.bun/bin:$PATH\" bunx @every-env/compound-plugin cleanup --target opencode"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
